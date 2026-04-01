@@ -1,3 +1,4 @@
+import Enums.WinStrategy;
 import Game.TicTacToe;
 import Model.Player;
 
@@ -9,7 +10,7 @@ public class Main {
         Player matul = new Player(1,"matul", 'M');
         Player rahul = new Player(2,"rahul", 'R');
 
-        TicTacToe game = new TicTacToe(3, List.of(matul,rahul));
+        TicTacToe game = new TicTacToe(2, List.of(matul,rahul), 2,WinStrategy.DEFAULT_WIN);
         game.startGame();
     }
 }
